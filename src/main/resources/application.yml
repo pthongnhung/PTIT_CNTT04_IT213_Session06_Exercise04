@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: ss06-hw04-banking-agent
+  ai:
+    openai:
+      api-key: ollama
+      base-url: http://localhost:11434/v1
+      chat:
+        model: qwen2.5:3b
+        temperature: 0.3
+
+logging:
+  level:
+    com.example.ss06hw04: DEBUG
